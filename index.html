@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Sekolah</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #eef3f8;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #ffffff;
+            padding: 25px 40px;
+            border-top: 8px solid #0b4a8b;
+        }
+
+        header h1 {
+            color: #0b4a8b;
+            font-size: 24px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            color: #444;
+            font-size: 14px;
+        }
+
+        /* Navigasi */
+        nav {
+            background-color: #0b4a8b;
+            padding: 12px 40px;
+            text-align: right;
+            color: #ffffff;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout Utama (Main + Aside bersebelahan) */
+        .container {
+            display: flex;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 0 20px;
+            align-items: flex-start;
+        }
+
+        main {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Kartu Konten */
+        section, article {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        h2, h3 {
+            color: #0b4a8b;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 18px;
+        }
+
+        h3 {
+            font-size: 16px;
+        }
+
+        /* Tanggal Artikel */
+        article p:first-of-type {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        /* Gambar & Caption */
+        figure {
+            margin-top: 15px;
+        }
+
+        figure img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 6px;
+            display: block;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Daftar di Aside */
+        aside ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        aside li {
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        /* Details & Summary */
+        details {
+            margin-top: 15px;
+            background-color: #f8fafc;
+            border: 1px solid #d9e2ec;
+            border-radius: 6px;
+            padding: 10px 14px;
+        }
+
+        summary {
+            font-weight: 600;
+            color: #0b4a8b;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        details p {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b4a8b;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+
+        /* Responsif untuk layar HP */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            nav {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SMK Teknologi Nusantara</h1>
+        <p>Berkarakter, Kompeten, dan Siap Menghadapi Dunia Kerja</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">Profil</a> |
+        <a href="#">Program Keahlian</a> |
+        <a href="#">Berita</a> |
+        <a href="#">Kontak</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <section>
+                <h2>Profil Sekolah</h2>
+                <p>SMK Teknologi Nusantara merupakan sekolah kejuruan yang mempersiapkan siswa memiliki kompetensi sesuai kebutuhan dunia kerja dan perkembangan teknologi.</p>
+            </section>
+
+            <section>
+                <h2>Program Keahlian</h2>
+                <p>Sekolah memiliki beberapa program keahlian di bidang teknologi dan keahlian lainnya.</p>
+            </section>
+
+            <article>
+                <h2>Siswa Mengikuti Praktikum Jaringan Komputer</h2>
+                <p>Dipublikasikan pada <time datetime="2026-10-02">2 Oktober 2026</time></p>
+                <p>Siswa mengikuti kegiatan praktikum jaringan komputer untuk memahami konfigurasi perangkat jaringan secara langsung.</p>
+
+                <figure>
+                    <img src="gambar/sekolah.webp" alt="Gedung sekolah">
+                    <figcaption>Gedung SMK Teknologi Nusantara</figcaption>
+                </figure>
+            </article>
+        </main>
+
+        <aside>
+            <h3>Informasi Sekolah</h3>
+            <ul>
+                <li>Jam masuk: 07.00 WIB</li>
+                <li>Senin – Jumat</li>
+                <li>Laboratorium Komputer</li>
+            </ul>
+
+            <details open>
+                <summary>Lihat Informasi Program Keahlian</summary>
+                <p>Program keahlian teknologi informasi mempelajari komputer, jaringan, sistem operasi, pemrograman, dan teknologi informasi lainnya.</p>
+            </details>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SMK Teknologi Nusantara</p>
+        <p>Website Profil Sekolah</p>
+    </footer>
+
+</body>
+</html>
+
+
